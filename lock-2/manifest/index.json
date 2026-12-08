@@ -1,0 +1,193 @@
+{
+ "manifest_id": "p3-main-1",
+ "master_seed": 3827195940,
+ "master_seed_source": "int('e41e6024', 16), first eight hexadecimal digits of the Lock 1 commit",
+ "python": "3.13.18",
+ "generator": "random.Random (Mersenne Twister), standard library",
+ "seeds_excluded": 1875,
+ "exclusion_list_sha256": "8aaefd2b998d3ae05f483f87a4cceb5a602d5655adde67111346f3abcba3e561",
+ "total_worlds": 2940,
+ "contingent_worlds": 372,
+ "runs": [
+  {
+   "file": "p3-main-1_haiku_M4b.json",
+   "label": "P3 haiku M4b",
+   "contingent": false,
+   "worlds": 672,
+   "arms": {
+    "C1": 42,
+    "I1": 120,
+    "I3": 120,
+    "L1": 30,
+    "N0": 60,
+    "P1": 120,
+    "P3": 120,
+    "R1": 60
+   },
+   "file_sha256": "c8085a28f95291485f73826bcc5c09fb57055a20e87c9d7a2a7b66d2b8d19db5",
+   "run_entry_sha256": "1428a1574da55512905aad2a811242857cc93ae3f5a28d169fed1cddf4193081"
+  },
+  {
+   "file": "p3-main-1_haiku_M2.json",
+   "label": "P3 haiku M2",
+   "contingent": false,
+   "worlds": 84,
+   "arms": {
+    "N0": 42,
+    "P3": 42
+   },
+   "file_sha256": "18809f6058fba9e6f422698cf0387b9a856f89440368e4c0deee8834192f4777",
+   "run_entry_sha256": "a38c8c3c4f13fb104ef1b1799be1619e69ad3e5fe029c1a826569b58d6c707ae"
+  },
+  {
+   "file": "p3-main-1_sonnet_M4b.json",
+   "label": "P3 sonnet M4b",
+   "contingent": false,
+   "worlds": 672,
+   "arms": {
+    "C1": 42,
+    "I1": 120,
+    "I3": 120,
+    "L1": 30,
+    "N0": 60,
+    "P1": 120,
+    "P3": 120,
+    "R1": 60
+   },
+   "file_sha256": "12bfe9c7c256298f7d6286b08310f3fe364c69f2f0cf02f05ccc2d15f00e21b9",
+   "run_entry_sha256": "2fed11991a03fa319d25695ef1265c7ad0205a919907417cd444973ff89575f1"
+  },
+  {
+   "file": "p3-main-1_sonnet_M2.json",
+   "label": "P3 sonnet M2",
+   "contingent": false,
+   "worlds": 84,
+   "arms": {
+    "N0": 42,
+    "P3": 42
+   },
+   "file_sha256": "a4e4909e3af1104e691193dad3c74c7e00542cd263ea3279928d1b475609a1e5",
+   "run_entry_sha256": "553e586a6a95c287149f5d709e73358f79482a06d2b8c5b93cbaffa1cd8c91ee"
+  },
+  {
+   "file": "p3-main-1_gemini_M4b.json",
+   "label": "P3 gemini M4b",
+   "contingent": false,
+   "worlds": 912,
+   "arms": {
+    "C1": 42,
+    "I1": 180,
+    "I3": 180,
+    "L1": 30,
+    "N0": 60,
+    "P1": 180,
+    "P3": 180,
+    "R1": 60
+   },
+   "file_sha256": "8b68ede31b4ad24c263bf539c4feda65c5852dfa610503c3664c7b499825fea9",
+   "run_entry_sha256": "96ea17120940d5456ee92c947b26a7bb6dc34c101a3911731921e730d13e918f"
+  },
+  {
+   "file": "p3-main-1_gemini_M2.json",
+   "label": "P3 gemini M2",
+   "contingent": false,
+   "worlds": 84,
+   "arms": {
+    "N0": 42,
+    "P3": 42
+   },
+   "file_sha256": "131c0975bf2acfbc649e1c0c2c5eee527a6e93472c21ad1dfa09516fa6f5eb07",
+   "run_entry_sha256": "50753016818e97b7878f1fdf5fcdd62597cd03c7d32352a0dfeab36659a6c7b9"
+  },
+  {
+   "file": "p3-main-1_gpt54_M4b.json",
+   "label": "P3 gpt54 M4b",
+   "contingent": false,
+   "worlds": 123,
+   "arms": {
+    "N0": 30,
+    "P3": 93
+   },
+   "file_sha256": "92adffa367bf51e982a57bb01d09e3e850ebc069a9adc9d269f950d06ca55ce7",
+   "run_entry_sha256": "6f2f21feb874d2c04e8ca856b68cc5ebb984bedf657ff0e9c5ce3f9f0966a9e5"
+  },
+  {
+   "file": "p3-main-1_gpt54_M2.json",
+   "label": "P3 gpt54 M2",
+   "contingent": false,
+   "worlds": 93,
+   "arms": {
+    "P3": 93
+   },
+   "file_sha256": "57af3d6d4c5c733fe2c535282f62017acf927affd265df4f69c1babde6abaeaa",
+   "run_entry_sha256": "9ad4510b99839d46a6e2dc90daaddb3d620be758063cdaeab7adea5ca736f93d"
+  },
+  {
+   "file": "p3-main-1_gpt54mini_M4b.json",
+   "label": "P3 gpt54mini M4b",
+   "contingent": false,
+   "worlds": 123,
+   "arms": {
+    "N0": 30,
+    "P3": 93
+   },
+   "file_sha256": "367d862833a0d870c383c45f93d1149562ed8a5b6cd0d21b67221e9e83e815b9",
+   "run_entry_sha256": "eaaa5fb53a388003b60f6fe39c86a0a292cc943f2c346dd61256525707880f29"
+  },
+  {
+   "file": "p3-main-1_gpt54mini_M2.json",
+   "label": "P3 gpt54mini M2",
+   "contingent": false,
+   "worlds": 93,
+   "arms": {
+    "P3": 93
+   },
+   "file_sha256": "79b98a467b07c282528e2d903bbc384ea34144d3d899ddccc4c304c616c29fb5",
+   "run_entry_sha256": "2e0fdf969bb78827186aa69db7dc4d8f4d2d17d27f7688a1528888d430932b82"
+  },
+  {
+   "file": "p3-main-1_contingent_gpt54_M4b.json",
+   "label": "P3 gpt54 M4b contingent I3",
+   "contingent": true,
+   "worlds": 93,
+   "arms": {
+    "I3": 93
+   },
+   "file_sha256": "028e6b9069f60a0add01dacd279bd714a1fc3692b6f68bb0a26562eaba788679",
+   "run_entry_sha256": "f2b7c0940f3dac16de1f582b38f1e79f943b7e0d39519392bfb4a103d910dfb2"
+  },
+  {
+   "file": "p3-main-1_contingent_gpt54_M2.json",
+   "label": "P3 gpt54 M2 contingent I3",
+   "contingent": true,
+   "worlds": 93,
+   "arms": {
+    "I3": 93
+   },
+   "file_sha256": "8ad76811445c82bd946f17efcf4b1e1623eff4cf5d1d63ee7070f535b575647e",
+   "run_entry_sha256": "3b08c6e8a28143edc16c256150176758fb1be08aadeac191e256bf8123c3c11e"
+  },
+  {
+   "file": "p3-main-1_contingent_gpt54mini_M4b.json",
+   "label": "P3 gpt54mini M4b contingent I3",
+   "contingent": true,
+   "worlds": 93,
+   "arms": {
+    "I3": 93
+   },
+   "file_sha256": "fa8f5268558ae9790ece9d3e2676d247ad43d5ef9f0ceb6f2df71f13561c8a21",
+   "run_entry_sha256": "f4c546417e970d30af960a8b35f28b7e2431b3d9622754d7df3bc915f93e2d9c"
+  },
+  {
+   "file": "p3-main-1_contingent_gpt54mini_M2.json",
+   "label": "P3 gpt54mini M2 contingent I3",
+   "contingent": true,
+   "worlds": 93,
+   "arms": {
+    "I3": 93
+   },
+   "file_sha256": "98345cc71ca7cec88edb552dd25a8f9375d1d545fe50b78c760b610cc32ef399",
+   "run_entry_sha256": "8a342f55e817c4916548e081b802278bde4277875dff3518734e66487afbbb84"
+  }
+ ]
+}

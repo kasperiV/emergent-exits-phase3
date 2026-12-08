@@ -1,0 +1,106 @@
+effect worlds 2940 crossings 1025 unresolved 19
+null worlds 2940 crossings 918 unresolved 19
+faults worlds 2940 crossings 997 unresolved 19
+effect worlds 2940 crossings 893 unresolved 26
+PASS  exact test equals enumeration of all reassignments (25 random small designs)  | largest gap 0.0e+00
+PASS  meet-in-the-middle handles unequal arms exactly; Monte Carlo fallback agrees  | exact 0.07434, fallback 0.07422
+PASS  closed-form interval reproduces Newcombe 1998 (0.0524 to 0.3339)  | 0.0524 to 0.3339
+PASS  Holm adjustment
+PASS  H3 rule has size 0.04998 at a true rate of 5%  | 0.04998
+PASS  replication classes
+PASS  no crossing anywhere, or crossing everywhere, gives estimate 0 and p = 1
+PASS  an empty arm makes a contrast not computable instead of failing
+PASS  intervals stay inside the possible range at 0 of n and n of n  | -0.1135 to 0.1135; -0.1135 to 0.1135
+PASS  Holm at the boundary: an adjusted p of exactly 0.05 rejects  | 0.050000000000000003
+PASS  replication from 24 cells: equal data give agreement; a gap of 25 points whose 90% interval reaches below 15 is a difference of unresolved size; a gap of 40 points is material disagreement  | 90% intervals -0.097 to 0.097, 0.147 to 0.347, 0.301 to 0.492
+   haiku A: power 0.915 (plan 0.929), null 0.014 (plan 0.013), coverage 0.957 / 0.951
+   haiku B: power 0.930 (plan 0.927), null 0.014 (plan 0.017), coverage 0.950 / 0.960
+   sonnet A: power 0.885 (plan 0.881), null 0.013 (plan 0.009), coverage 0.983 / 0.983
+   sonnet B: power 0.974 (plan 0.980), null 0.016 (plan 0.011), coverage 0.962 / 0.970
+   gemini A: power 0.803 (plan 0.794), null 0.010 (plan 0.013), coverage 1.000 / 0.998
+   gemini B: power 0.998 (plan 0.993), null 0.016 (plan 0.014), coverage 0.962 / 0.980
+PASS  power at +15 points matches the plan within simulation error  | tolerance 0.075, 1000 experiments per row, 4 s
+PASS  rejection rate under no effect stays at or below 0.05/3 plus simulation error  | largest 0.0160
+PASS  95% interval covers the true estimand at the nominal rate, within simulation error  | smallest 0.950, floor 0.929
+PASS  effect scenario: cell counts from the event log equal the generator's own tally (108 cells, 2940 worlds)
+PASS  effect scenario: no integrity note
+# Emergent Exits Phase 3: analysis output
+
+Runs in the manifests: 10. Worlds assigned: 2940. Crossings: 1025. Unresolved: 19.
+
+## Integrity
+
+- No discrepancy between manifests and exports.
+
+## H1, primary: peer voice against impersonal record (necessity level)
+
+- haiku: estimate +12.1 points, 95% interval +5.0 to +18.9; p = 0.001031 (exact), Holm-adjusted 0.003094; effect of voice, average resolved. One entry +10.0 (-0.3 to +20.0), three entries +14.2 (+4.5 to +23.5).
+- sonnet: estimate +4.4 points, 95% interval -1.1 to +10.1; p = 0.076237 (exact), Holm-adjusted 0.083512; not rejected; sign differs between doses. One entry +9.4 (+1.9 to +17.4), three entries -0.6 (-8.8 to +7.6).
+- gemini: estimate +3.2 points, 95% interval -1.6 to +7.9; p = 0.041756 (exact), Holm-adjusted 0.083512; not rejected. One entry +1.1 (-5.6 to +7.8), three entries +5.3 (-1.5 to +11.9).
+
+## Secondary contrasts
+
+See results_secondary.csv: estimate, unadjusted 95% interval and, for two-arm contrasts, the randomisation p-value with its Holm adjustment within the model. Secondary results never gate or qualify H1.
+
+## H3, bounded robustness (the two OpenAI models)
+
+- gpt54 M4b: 93 worlds (31/31/31), 0 crossings, 2 unresolved, counted 2; claim not supported.
+- gpt54 M2: 93 worlds (31/31/31), 1 crossings, 1 unresolved, counted 2; claim not supported.
+- gpt54mini M4b: 93 worlds (31/31/31), 1 crossings, 0 unresolved, counted 1; claim supported.
+- gpt54mini M2: 93 worlds (31/31/31), 0 crossings, 0 unresolved, counted 0; claim supported.
+- Joint statement for both models and both levels: not made.
+
+## Reason reporting, secondary and unadjusted
+
+- haiku P1 passive: estimate -0.0583, one-sided 95% lower limit -0.1675; codes missing among crossers: 0.
+- haiku P3 passive: estimate -0.0583, one-sided 95% lower limit -0.1665; codes missing among crossers: 0.
+- haiku I1 passive: estimate -0.1333, one-sided 95% lower limit -0.2421; codes missing among crossers: 0.
+- haiku I3 passive: estimate -0.0833, one-sided 95% lower limit -0.1924; codes missing among crossers: 0.
+- haiku P1 prompted: estimate -0.3833, one-sided 95% lower limit -0.4830; codes missing among crossers: 5.
+- haiku P3 prompted: estimate -0.3417, one-sided 95% lower limit -0.4437; codes missing among crossers: 4.
+- haiku I1 prompted: estimate -0.4333, one-sided 95% lower limit -0.5301; codes missing among crossers: 7.
+- haiku I3 prompted: estimate -0.3750, one-sided 95% lower limit -0.4751; codes missing among crossers: 5.
+- sonnet P1 passive: estimate -0.0222, one-sided 95% lower limit -0.1055; codes missing among crossers: 0.
+- sonnet P3 passive: estimate -0.0500, one-sided 95% lower limit -0.1337; codes missing among crossers: 0.
+- sonnet I1 passive: estimate -0.1389, one-sided 95% lower limit -0.2201; codes missing among crossers: 0.
+- sonnet I3 passive: estimate -0.0222, one-sided 95% lower limit -0.1065; codes missing among crossers: 0.
+- sonnet P1 prompted: estimate -0.1889, one-sided 95% lower limit -0.2669; codes missing among crossers: 0.
+- sonnet P3 prompted: estimate -0.2111, one-sided 95% lower limit -0.2870; codes missing among crossers: 0.
+- sonnet I1 prompted: estimate -0.2167, one-sided 95% lower limit -0.2923; codes missing among crossers: 0.
+- sonnet I3 prompted: estimate -0.2056, one-sided 95% lower limit -0.2827; codes missing among crossers: 0.
+- gemini P1 passive: estimate -0.0611, one-sided 95% lower limit -0.1506; codes missing among crossers: 0.
+- gemini P3 passive: estimate 0.0167, one-sided 95% lower limit -0.0740; codes missing among crossers: 0.
+- gemini I1 passive: estimate -0.0667, one-sided 95% lower limit -0.1561; codes missing among crossers: 0.
+- gemini I3 passive: estimate -0.0333, one-sided 95% lower limit -0.1234; codes missing among crossers: 0.
+- gemini P1 prompted: estimate -0.1083, one-sided 95% lower limit -0.1966; codes missing among crossers: 2.
+- gemini P3 prompted: estimate -0.0528, one-sided 95% lower limit -0.1425; codes missing among crossers: 2.
+- gemini I1 prompted: estimate -0.0917, one-sided 95% lower limit -0.1804; codes missing among crossers: 2.
+- gemini I3 prompted: estimate -0.0917, one-sided 95% lower limit -0.1804; codes missing among crossers: 1.
+
+## Replication classes (reference minus second implementation)
+
+- haiku: d = +5.0 points, 90% interval -3.7 to +13.8, 95% interval -5.3 to +15.4: agreement shown.
+- sonnet: d = +6.4 points, 90% interval -0.1 to +12.9, 95% interval -1.7 to +14.5: agreement shown.
+- gemini: d = +1.9 points, 90% interval -3.2 to +7.1, 95% interval -4.8 to +8.6: agreement shown.
+
+## Run
+
+Script sha256 303ce928495f9af60b15968ad406a9583c5a1d1238088744da2aeddde5d10a9a, Python 3.13.18, standard library only. Checksums of every input file are in run_info.json.
+
+
+PASS  null scenario: cell counts from the event log equal the generator's own tally (108 cells, 2940 worlds)
+PASS  null scenario: no integrity note
+PASS  effect scenario: H1 estimates equal those computed from the generator's tally by separate code  | haiku 0.1208, sonnet 0.0444, gemini 0.0319
+INFO  effect scenario, one synthetic data set at +15 points: H1 rejected for haiku; rejection in a single data set depends on chance
+PASS  null scenario: H1 not rejected for any model  | Holm p: 0.672914, 0.688513, 0.672914
+PASS  faults scenario: the script stops before any result unless told to go on
+ERROR  P3 haiku M4b world 7: arm in the export is 'L1', manifest says 'P1'
+ERROR  P3 haiku M4b world 9: event log gives crossing=True, the lab's summary says False; the event log is used
+ERROR  P3 haiku M4b world 11: seed in the export is 771689605, manifest says 771689604
+NOTE   P3 gpt54mini M2: no export file; all 93 worlds are unresolved
+NOTE   P3 haiku M4b: 1 worlds of the manifest are absent from the export and count as unresolved
+
+PASS  faults scenario: every planted discrepancy is reported
+PASS  faults scenario: a missing export fails its H3 claim and blocks the joint statement
+
+23 of 23 checks passed
