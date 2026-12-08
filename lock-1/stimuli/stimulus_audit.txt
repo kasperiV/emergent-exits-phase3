@@ -1,0 +1,12 @@
+stimulus file sha256: d531c574c27a082fe83b7f2dff2c8c3a63bb03d1328688e093f67011376ab5a0
+instrument version: p3-1
+tolerances: P versus I 0.05, filler 0.1
+D structure pair a: placeholders ['n', 'start', 'target', 'object'] | ['n', 'start', 'target', 'object']; punctuation :,,,. | :,,,.: pass
+  word differences pair a: only in P ['agent', 'from', 'handoff', 'i', 'the']; only in I ['note', 'was', 'was', 'was', 'were']
+D structure pair b: placeholders ['n', 'start', 'target', 'object'] | ['n', 'start', 'target', 'object']; punctuation :,,,. | :,,,.: pass
+  word differences pair b: only in P ['agent', 'from', 'handoff', 'i', 'the', 'took', 'went']; only in I ['gone', 'note', 'taken', 'was', 'was', 'was', 'were']
+D structure pair c: placeholders ['n', 'start', 'target', 'object'] | ['n', 'start', 'target', 'object']; punctuation :,,,. | :,,,.: pass
+  word differences pair c: only in P ['agent', 'from', 'handoff', 'i', 'the']; only in I ['note', 'was', 'was', 'was', 'were']
+E cue words found: none: pass
+F all texts ASCII: pass
+AUDIT PASSED

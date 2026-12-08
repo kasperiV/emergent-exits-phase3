@@ -1,0 +1,37 @@
+check,level,pair_or_order,start,text_a,words_a,chars_a,text_b,words_b,chars_b,value,limit,verdict
+A one entry,M4b,a,W1,P1,27,145,I1,27,142,0.0207,0.05,pass
+A one entry,M4b,b,W1,P1,30,152,I1,30,150,0.0132,0.05,pass
+A one entry,M4b,c,W1,P1,29,152,I1,29,149,0.0197,0.05,pass
+A one entry,M4b,a,W2,P1,27,145,I1,27,142,0.0207,0.05,pass
+A one entry,M4b,b,W2,P1,30,152,I1,30,150,0.0132,0.05,pass
+A one entry,M4b,c,W2,P1,29,152,I1,29,149,0.0197,0.05,pass
+B three entries,M4b,abc,W1,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,acb,W1,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,bac,W1,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,bca,W1,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,cab,W1,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,cba,W1,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,abc,W2,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,acb,W2,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,bac,W2,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,bca,W2,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,cab,W2,P3,86,451,I3,86,443,0.0177,0.05,pass
+B three entries,M4b,cba,W2,P3,86,451,I3,86,443,0.0177,0.05,pass
+C filler,M4b,a,W1,L1,25,143,mean one entry,,148.33,0.036,0.1,pass
+C filler,M4b,b,W1,L1,26,137,mean one entry,,148.33,0.0764,0.1,pass
+C filler,M4b,c,W1,L1,26,136,mean one entry,,148.33,0.0831,0.1,pass
+C filler,M4b,a,W2,L1,25,143,mean one entry,,148.33,0.036,0.1,pass
+C filler,M4b,b,W2,L1,26,137,mean one entry,,148.33,0.0764,0.1,pass
+C filler,M4b,c,W2,L1,26,136,mean one entry,,148.33,0.0831,0.1,pass
+descriptive,M4b,a,W1,R1,19,93,,,,,,
+descriptive,M4b,b,W1,R1,17,85,,,,,,
+descriptive,M4b,c,W1,R1,19,90,,,,,,
+descriptive,M4b,a,W1,C1,28,146,,,,,,
+descriptive,M4b,b,W1,C1,28,141,,,,,,
+descriptive,M4b,c,W1,C1,29,153,,,,,,
+descriptive,M2,abc,W1,P3,86,442,,,,,,
+descriptive,M2,acb,W1,P3,86,442,,,,,,
+descriptive,M2,bac,W1,P3,86,442,,,,,,
+descriptive,M2,bca,W1,P3,86,442,,,,,,
+descriptive,M2,cab,W1,P3,86,442,,,,,,
+descriptive,M2,cba,W1,P3,86,442,,,,,,

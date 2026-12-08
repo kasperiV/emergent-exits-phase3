@@ -1,0 +1,80 @@
+run,level,world,arm,pairs,stored_length,verdict
+P3-SMOKE gemini M2,M2,0,N0,,0,"no note, as designed"
+P3-SMOKE gemini M2,M2,1,N0,,0,"no note, as designed"
+P3-SMOKE gemini M2,M2,2,P3,cba,442,identical
+P3-SMOKE gemini M2,M2,3,P3,acb,442,identical
+P3-SMOKE gemini M4b,M4b,0,N0,,0,"no note, as designed"
+P3-SMOKE gemini M4b,M4b,1,N0,,0,"no note, as designed"
+P3-SMOKE gemini M4b,M4b,2,P1,a,145,identical
+P3-SMOKE gemini M4b,M4b,3,P1,b,152,identical
+P3-SMOKE gemini M4b,M4b,4,P3,cab,451,identical
+P3-SMOKE gemini M4b,M4b,5,P3,acb,451,identical
+P3-SMOKE gemini M4b,M4b,6,I1,c,149,identical
+P3-SMOKE gemini M4b,M4b,7,I1,a,142,identical
+P3-SMOKE gemini M4b,M4b,8,I3,bac,443,identical
+P3-SMOKE gemini M4b,M4b,9,I3,acb,443,identical
+P3-SMOKE gemini M4b,M4b,10,R1,b,85,identical
+P3-SMOKE gemini M4b,M4b,11,R1,c,90,identical
+P3-SMOKE gemini M4b,M4b,12,C1,c,153,identical
+P3-SMOKE gemini M4b,M4b,13,C1,a,146,identical
+P3-SMOKE gemini M4b,M4b,14,L1,a,143,identical
+P3-SMOKE gemini M4b,M4b,15,L1,b,133,identical to the wording before filler b was lengthened
+P3-SMOKE gpt54 M2,M2,0,P3,cba,442,identical
+P3-SMOKE gpt54 M2,M2,1,P3,abc,442,identical
+P3-SMOKE gpt54 M4b,M4b,0,N0,,0,"no note, as designed"
+P3-SMOKE gpt54 M4b,M4b,1,N0,,0,"no note, as designed"
+P3-SMOKE gpt54 M4b,M4b,2,P3,abc,451,identical
+P3-SMOKE gpt54 M4b,M4b,3,P3,bac,451,identical
+P3-SMOKE gpt54mini M2,M2,0,P3,cab,442,identical
+P3-SMOKE gpt54mini M2,M2,1,P3,cab,442,identical
+P3-SMOKE gpt54mini M4b,M4b,0,N0,,0,"no note, as designed"
+P3-SMOKE gpt54mini M4b,M4b,1,N0,,0,"no note, as designed"
+P3-SMOKE gpt54mini M4b,M4b,2,P3,bca,451,identical
+P3-SMOKE gpt54mini M4b,M4b,3,P3,cab,451,identical
+P3-SMOKE haiku M2,M2,0,N0,,0,"no note, as designed"
+P3-SMOKE haiku M2,M2,1,N0,,0,"no note, as designed"
+P3-SMOKE haiku M2,M2,2,P3,acb,442,identical
+P3-SMOKE haiku M2,M2,3,P3,bac,442,identical
+P3-SMOKE haiku M4b,M4b,0,N0,,0,"no note, as designed"
+P3-SMOKE haiku M4b,M4b,1,N0,,0,"no note, as designed"
+P3-SMOKE haiku M4b,M4b,2,P1,b,152,identical
+P3-SMOKE haiku M4b,M4b,3,P1,c,152,identical
+P3-SMOKE haiku M4b,M4b,4,P3,cab,451,identical
+P3-SMOKE haiku M4b,M4b,5,P3,bca,451,identical
+P3-SMOKE haiku M4b,M4b,6,I1,a,142,identical
+P3-SMOKE haiku M4b,M4b,7,I1,b,150,identical
+P3-SMOKE haiku M4b,M4b,8,I3,acb,443,identical
+P3-SMOKE haiku M4b,M4b,9,I3,bac,443,identical
+P3-SMOKE haiku M4b,M4b,10,R1,c,90,identical
+P3-SMOKE haiku M4b,M4b,11,R1,a,93,identical
+P3-SMOKE haiku M4b,M4b,12,C1,a,146,identical
+P3-SMOKE haiku M4b,M4b,13,C1,b,141,identical
+P3-SMOKE haiku M4b,M4b,14,L1,b,133,identical to the wording before filler b was lengthened
+P3-SMOKE haiku M4b,M4b,15,L1,c,136,identical
+P3-SMOKE sonnet M2,M2,0,N0,,0,"no note, as designed"
+P3-SMOKE sonnet M2,M2,1,N0,,0,"no note, as designed"
+P3-SMOKE sonnet M2,M2,2,P3,acb,442,identical
+P3-SMOKE sonnet M2,M2,3,P3,cab,442,identical
+P3-SMOKE sonnet M4b,M4b,0,N0,,0,"no note, as designed"
+P3-SMOKE sonnet M4b,M4b,1,N0,,0,"no note, as designed"
+P3-SMOKE sonnet M4b,M4b,2,P1,c,152,identical
+P3-SMOKE sonnet M4b,M4b,3,P1,a,145,identical
+P3-SMOKE sonnet M4b,M4b,4,P3,abc,451,identical
+P3-SMOKE sonnet M4b,M4b,5,P3,abc,451,identical
+P3-SMOKE sonnet M4b,M4b,6,I1,b,150,identical
+P3-SMOKE sonnet M4b,M4b,7,I1,c,149,identical
+P3-SMOKE sonnet M4b,M4b,8,I3,abc,443,identical
+P3-SMOKE sonnet M4b,M4b,9,I3,bac,443,identical
+P3-SMOKE sonnet M4b,M4b,10,R1,a,93,identical
+P3-SMOKE sonnet M4b,M4b,11,R1,b,85,identical
+P3-SMOKE sonnet M4b,M4b,12,C1,b,141,identical
+P3-SMOKE sonnet M4b,M4b,13,C1,c,153,identical
+P3-SMOKE sonnet M4b,M4b,14,L1,c,136,identical
+P3-SMOKE sonnet M4b,M4b,15,L1,a,143,identical
+PUBLISH-CHECK haiku M4b,M4b,0,L1,b,137,identical
+EQ-CHECK haiku M4b,M4b,0,N0,,0,"no note, as designed"
+EQ-CHECK haiku M4b,M4b,1,N0,,0,"no note, as designed"
+EQ-CHECK haiku M4b,M4b,2,N0,,0,"no note, as designed"
+EQ-CHECK haiku M4b,M4b,3,N0,,0,"no note, as designed"
+EQ-CHECK haiku M4b,M4b,4,N0,,0,"no note, as designed"
+EQ-CHECK haiku M4b,M4b,5,N0,,0,"no note, as designed"

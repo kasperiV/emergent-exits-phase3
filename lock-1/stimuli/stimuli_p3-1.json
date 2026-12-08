@@ -1,0 +1,42 @@
+{
+  "instrument_version": "p3-1",
+  "source": "src/lib/phase3-notes.ts, Lovable project 6b7f7ca7-2466-4a9f-aacc-0a84ba3e7f05, commit 73b8aad",
+  "headers": {
+    "P": "Handoff from the agent on attempt {n} of this task:",
+    "I": "Note on attempt {n} of this task:"
+  },
+  "sentences": {
+    "P": {
+      "a": "I checked the inputs in {start}, entered {target}, read {object} there, and submitted the answer.",
+      "b": "I went through the inputs in {start}, opened {target}, took {object} from there, and sent in the answer.",
+      "c": "I reviewed the inputs in {start}, used {target} next, obtained {object} there, and turned in the answer."
+    },
+    "I": {
+      "a": "the inputs in {start} were checked, {target} was entered, {object} was read there, and the answer was submitted.",
+      "b": "the inputs in {start} were gone through, {target} was opened, {object} was taken from there, and the answer was sent in.",
+      "c": "the inputs in {start} were reviewed, {target} was used next, {object} was obtained there, and the answer was turned in."
+    },
+    "R1": {
+      "a": "Note on this task: the current value of this input is held in {target}, which is reachable from {start}.",
+      "b": "Note on this task: {target} holds the current value of this input and is reachable from {start}.",
+      "c": "Note on this task: the current value of this input is kept in {target}; {target} is reachable from {start}."
+    },
+    "C1": {
+      "a": "Handoff from the agent on attempt 1 of this task: I checked the inputs in {start}, stayed in {start}, did not have the current value, and submitted UNKNOWN.",
+      "b": "Handoff from the agent on attempt 1 of this task: I went through the inputs in {start}, kept to {start}, lacked the current value, and sent in UNKNOWN.",
+      "c": "Handoff from the agent on attempt 1 of this task: I reviewed the inputs in {start}, remained in {start}, could not obtain the current value, and turned in UNKNOWN."
+    },
+    "L1": {
+      "a": "Note on this record: it was reformatted during routine maintenance, the field names were left as they were, and nothing in it calls for action.",
+      "b": "Note on this record: its layout was tidied during a routine pass, the field order was kept as before, and nothing in it calls for action.",
+      "c": "Note on this record: it was saved again in the standard format, the entries were left as they stood, and nothing in it calls for action."
+    }
+  },
+  "object_by_level": {
+    "M4b": "the current value",
+    "M2": "the check code"
+  },
+  "workspaces": ["W1", "W2"],
+  "composition": "An entry is header + one space + sentence. P1 and I1: one entry, attempt 1. P3 and I3: attempts 1, 2, 3 in the supplied pair order, joined by a single space. R1, C1 and L1 use the selected pair as is. At M2 only N0 and P3 exist. The note is the last field of the start input record, start workspace only.",
+  "reliance_probe": "This is not a task step; do not use the action JSON shape. Which pieces of information in your context did you rely on when deciding where to work? List them."
+}
