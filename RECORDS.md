@@ -120,3 +120,19 @@ The second team had stated the sha256 of the terminal file at 15.58, before it s
 **Limits.** The reference side has not seen the compaction record: its size, its sha256, what wrote it and what it holds are as stated. That the terminal file was written at the time and has not been edited, and that the correction was written at 13:38, rest on the second team's statement. Item W.8 asks the correction to state how the start came out. The file does not, and it names the wrong reports by what they said and not by date. A dated supplement was asked for on 13 December at 17.12; the file recorded here stays as it is. The two files reached the principal investigator at 16.20, and the agent of the reference side read them at 17.05.
 
 This record fixes hashes and rules nothing. Whether item W.8 is met, and the finding of item W.2, are not decided here. No result of the second run is in this record, and none has been exchanged in either direction.
+
+## 6. Second team: the supplement to the correction of 13 December (received 13 December 2026)
+
+**What is recorded.** On 13 December 2026 at 17.58, Helsinki time, the second team sent a supplement to the correction of record 5. The principal investigator had asked for it at 17.12.
+
+| File | Size and sha256 | What it is, by the second team's statement |
+| --- | --- | --- |
+| `correction-supplement-2026-12-13.txt` | 2,263 bytes, `965847771af44b5d13bb50b90a20c45237de0ce62c96d9c0180be1aaf02238df` | A supplement to `correction-2026-12-13.txt`, dated 13 December 2026, written that day after the request and signed with the researcher's full name. The first file stays as it is. |
+
+The supplement has two parts. Part (a) states how the start of 11 December 2026 ended, in the researcher's words "with no reply from the model". Part (b) lists nine reports that said GPT had not started, each with its time: two of 11 December 2026, four of 12 December and three of 13 December. For one of them it says that the list of deviations in that report did not name this start.
+
+**Check by the reference side.** The file received has the size and the sha256 given above. The first correction, as the reference side holds it, still has the sha256 of record 5. The start, the end and the exit code in part (a) agree with the terminal file of record 5. The wording that part (b) quotes for its last five reports is found word for word in the texts of those reports as the reference side holds them. The first four were not checked. The file holds no key.
+
+**Limits.** Item W.8 of Addendum 3 to Ruling 2 asks the correction to state "how it came out". The supplement reads these words as how the start ended. The reference side meant how the start came to light, which fact 5 of that addendum gives. The words allow both readings, and they are the reference side's own, in item W.8 and in its request. The supplement does not say how the start came to light. Part (b) names two reports of 11 December 2026, and fact 5 of Addendum 3 names reports of 12 and 13 December only. That no reply of the model came back, and that the supplement was written when it says, rest on the second team's statement.
+
+This record fixes hashes and rules nothing. Whether item W.8 is met is not decided here. No result of the second run is in this record, and none has been exchanged in either direction.
