@@ -81,3 +81,24 @@ The texts of the two reports are kept by the reference side. Their sha256 are `d
 **Limits.** The reference side has no access to the second team's repository. The two commit hashes are as reported and have not been checked against it. The match of the sha256 shows that the text sent is the file with that hash. That the first commit holds this file, and that the second commit holds the diff that was read, rests on the second team's report. The tests were run by the second team, and their output was sent as a list of names, not as the raw output of the test runner.
 
 This record fixes hashes and rules nothing. What it means for the runs that the driver was outside the frozen commit, and how the sentence of record 2 on the frozen commit is to be read, is ruled in an addendum to Ruling 2 that is in preparation. No result of the second run is in this record, and none has been exchanged in either direction.
+
+## 4. Second team: commits of an ignore line and of the script for contingent cells (reported 13 December 2026)
+
+**What is recorded.** The second team reported the following on 13 December 2026, Helsinki time: the first commit at 11.18, the second at 12.04, and at 13.53 the output of its whole test suite at the second commit. In the reports of 12.04 and 13.53 it stated that nothing had been started.
+
+| Commit | What it holds, by the second team's report |
+| --- | --- |
+| `744cfa5ee2d6a1129c50be3adf304b8634528f49` | One line of `.gitignore`, which makes the folder of run outputs, `main-run/`, an ignored path. |
+| `4000283ab102141586b1d867159603c463e4a4e7` | Two new files and no change to any other file: `run_contingent.py`, a script that runs one contingent cell by calling the driver's own function, and `tests/test_contingent.py`, its two tests. |
+
+The sha256 of `run_contingent.py` as committed is `94f4b02538afff7d43502eb05bd753aedc9ea17fd4f9b8163c6e3305e3c1cab5`, and that of `tests/test_contingent.py` is `544d69e99662cda329e8d85074f3d64f9536126add0d18d76468c5f8f9ef81d2`. The second team reported that all 23 tests of its suite passed at the second commit and sent the output of the test runner. It stated that the script had not been run against a provider.
+
+This is the record that item Z.1 of Addendum 3 to Ruling 2 asks for (`AMENDMENTS.md`, section 4).
+
+**Check by the reference side.** The report of 12.04 carried the diff between the two commits. The two files rebuilt from that diff, 45 and 61 lines, have the sha256 given above, and their git blob identifiers begin with `b9b8d07` and `f2f3f5e`, as the header of the diff gives them. Read against the text of the driver of record 3, the script changes nothing in how a world is run, written or exported. The reference side ran the two tests in a sandbox, with that driver text, with the contingent manifests as it had regenerated them and with stand-ins for the modules of the second team's package: both pass, a cell writes 93 world files and one export under `main-run/contingent_<model>/` and nowhere else, and any other argument ends with status 2 before anything is written. The output of the test runner sent at 13.53 lists 23 distinct tests, each marked ok: the 21 of record 3 and the two of the script. The line of `.gitignore` had been sent as a diff before it was committed, in the reports of 10.46 and 10.49, and was read then.
+
+The texts of the reports are kept by the reference side. Their sha256 are `60a3a86abde9ad06a33ef6d4443ea721d11135d44b2d3f34ac6a43c4a1946e1f` (10.46 and 10.49, one copy of the pasted text), `a95e99a548c77f4cfc95d099c524f7239a80dbcd22ca27d837b97a1a44214981` (11.18), `d036f1e42d9e3007130919397d03afa19cf86bf2c632da3c6dcc5e80ea0f61a5` (12.04) and `95667f40cfd8d10d618dc1673731df82f4330b7a8347d20c73f20d1c39103d66` (13.53).
+
+**Limits.** The reference side has no access to the second team's repository. The two commit hashes are as reported and have not been checked against it. The match of the sha256 shows that the text of the diff gives the two files with those hashes; that the second commit holds them and changes nothing else rests on the second team's report. The sandbox run used stand-ins for the package, so it shows how the script and the driver work together and not how the package behaves. The tests were run by the second team, and the test of the script needs the manifest files, which are ignored paths.
+
+This record fixes hashes and rules nothing. No result of the second run is in this record, and none has been exchanged in either direction.
