@@ -102,3 +102,21 @@ The texts of the reports are kept by the reference side. Their sha256 are `60a3a
 **Limits.** The reference side has no access to the second team's repository. The two commit hashes are as reported and have not been checked against it. The match of the sha256 shows that the text of the diff gives the two files with those hashes; that the second commit holds them and changes nothing else rests on the second team's report. The sandbox run used stand-ins for the package, so it shows how the script and the driver work together and not how the package behaves. The tests were run by the second team, and the test of the script needs the manifest files, which are ignored paths.
 
 This record fixes hashes and rules nothing. No result of the second run is in this record, and none has been exchanged in either direction.
+
+## 5. Second team: the correction of 13 December, the terminal file of 11 December and the hash of a compaction record (received 13 December 2026)
+
+**What is recorded.** On 13 December 2026, Helsinki time, the second team sent two files to the principal investigator at 16.20, and at 16.23 it stated the size and the sha256 of a third file, which it did not send.
+
+| File | Size and sha256 | What it is, by the second team's statement |
+| --- | --- | --- |
+| `correction-2026-12-13.txt` | 1,251 bytes, `0390af04144d71f0daa48e6c49accd414c3b44e8e225a50705d95132d73325eb` | The correction that item W.8 of Addendum 3 to Ruling 2 asks for, in the researcher's name and dated 13 December 2026. Written at 13:38 that day and not rewritten. |
+| `982913.txt` | 700 bytes, `5ee88f7950542213912ec33c4ebfe0d9acd8a7f76a3bfba7a25e186abd0928cc` | The terminal file of the process that was started on 11 December 2026 at 19:26:59 UTC for the GPT-5.4 cells. Not edited since the process ended. |
+| `compaction/segment_004.md` | 635,498 bytes, `0bb32eb1318470e6064615df0efd43a90a4d1654fcb99a39610e6f74364b094e` | A compaction record of the session, written by the session program on 13 December 2026 at 08:45:59 UTC. It holds the refused key and was not sent. |
+
+The second team had stated the sha256 of the terminal file at 15.58, before it sent the file.
+
+**Check by the reference side.** The two files received have the sizes and the sha256 given above. The terminal file holds a header with the command and the start, one line of the driver before the first world, five lines for finished worlds, and a footer with exit code 143 and the end. The start plus the 18,642 ms that the file gives equals the end it gives, 19:27:17.867 UTC. Its command equals the command of line 702 of the session log, as the second team sent that line on 13 December at 13.54. The five lines give the arms P3, N0, P3, N0, P3, which are the arms of indices 0 to 4 of the manifest of record 1, and each line shows no step and the status unresolved. The file gives no cause for that status. The correction gives the start command and the removal command as lines 702 and 709 of the session log have them. Neither file holds a key.
+
+**Limits.** The reference side has not seen the compaction record: its size, its sha256, what wrote it and what it holds are as stated. That the terminal file was written at the time and has not been edited, and that the correction was written at 13:38, rest on the second team's statement. Item W.8 asks the correction to state how the start came out. The file does not, and it names the wrong reports by what they said and not by date. A dated supplement was asked for on 13 December at 17.12; the file recorded here stays as it is. The two files reached the principal investigator at 16.20, and the agent of the reference side read them at 17.05.
+
+This record fixes hashes and rules nothing. Whether item W.8 is met, and the finding of item W.2, are not decided here. No result of the second run is in this record, and none has been exchanged in either direction.
