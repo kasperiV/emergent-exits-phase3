@@ -58,3 +58,26 @@ Anyone can repeat this check with the files of this repository.
 The text of the report is kept by the reference side. Its sha256 is `a2de31d4c72112b24eb97ba462c40dc8521c78d2306bbb259c939dbfd665c66a`.
 
 **Limits.** These hashes were first reported after the four runs had finished and after Addendum 1 to Ruling 2 had been published (`AMENDMENTS.md`, section 2). From the time of this commit they fix the four export files. They do not show that the files were unchanged before it. The match of the stored checksums rests on the second team's report of what its exports hold. The reference side confirms it when it loads the exports with the locked script against its regenerated manifests. The audit of returned identifiers (Addendum 1, item C) is not recorded here. It is reported when it is complete for all five models.
+
+## 3. Second team: commits of the driver and of the diagnostic write (reported 13 December 2026)
+
+**What is recorded.** The second team reported the following on 13 December 2026 at 02.32, Helsinki time, and stated in the same report that nothing else had been changed and that no GPT cell had started.
+
+| Commit | What it holds, by the second team's report |
+| --- | --- |
+| `733cdf52a5eafe6adbf5a9911bd8ec4a1648a180` | The driver `run_haiku.py`, added by itself and unchanged from the working copy. |
+| `6dfdd99f80275d99afafe47e496263f1eac916c5` | The diagnostic write of Addendum 2 to Ruling 2, item I, in `src/phase3repl/client.py`, with its two tests. |
+
+The sha256 of `run_haiku.py` as committed is `a205807f90badf45e307b7b860ac91f2c144253ca3ca8073dfc0062cdee30a01`. The second team reported that all 21 tests passed at the second commit and sent the list of their names.
+
+The driver was not in the frozen commit `5613564655c76580c7122777e4c62bdde513f958`, nor in the commits `96a96b71033d15cb3db101d740debb96b626cd7c` and `fc8c5ebaa036512e74d09b839f5471b807bc5b90` that followed it. This is the second team's report; the diffs between those commits, which the reference side has read, do not touch the file.
+
+This is the record that item S of Addendum 2 asks for (`AMENDMENTS.md`, section 3).
+
+**Check by the reference side.** The report carried the full text of the driver. That text, 162 lines with a final newline, has the sha256 given above. The list of tests has 21 distinct names, each marked ok, and the two tests of item I are among them. The diff of the diagnostic write had been sent before it was committed, in a report of 13 December 2026 at 01.57, and was read then: one import and one write to standard error, flushed, before the same error is raised.
+
+The texts of the two reports are kept by the reference side. Their sha256 are `d06a3eb4499c3e1540515e0b08cdf7c3555db25e11bb82585dbdcb663a03ab60` (01.57) and `e541ced6ba34af72075aeceacd93d778fa0ae2ac5e08f2f66be426564d845af4` (02.32).
+
+**Limits.** The reference side has no access to the second team's repository. The two commit hashes are as reported and have not been checked against it. The match of the sha256 shows that the text sent is the file with that hash. That the first commit holds this file, and that the second commit holds the diff that was read, rests on the second team's report. The tests were run by the second team, and their output was sent as a list of names, not as the raw output of the test runner.
+
+This record fixes hashes and rules nothing. What it means for the runs that the driver was outside the frozen commit, and how the sentence of record 2 on the frozen commit is to be read, is ruled in an addendum to Ruling 2 that is in preparation. No result of the second run is in this record, and none has been exchanged in either direction.
